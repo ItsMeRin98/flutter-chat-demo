@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1013409882361",
+    "project_id": "mentalhealth-chatapps",
+    "storage_bucket": "mentalhealth-chatapps.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1013409882361:android:ea6d69cd445f50c8e7c228",
+        "android_client_info": {
+          "package_name": "com.dfa.flutterchatdemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDvG_CczhvasSTjbmYjEBSoJaRCQ8OFYvQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
